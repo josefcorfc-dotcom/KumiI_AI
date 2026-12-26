@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Kumi Engine</string>
+    <string name="header_title">Kumi Engine</string>
+    <string name="header_subtitle">Panel de repositorio público y visualización local</string>
+    <string name="version_badge">v%1$s</string>
+    <string name="package_label">Paquete: %1$s</string>
+    <string name="repo_card_title">Repositorio en GitHub</string>
+    <string name="repo_refresh">Sincronizar</string>
+    <string name="repo_open">Abrir repositorio</string>
+    <string name="metric_stars">Estrellas</string>
+    <string name="metric_forks">Forks</string>
+    <string name="metric_last_commit">Último commit</string>
+    <string name="metric_commit_sha">SHA: %1$s</string>
+    <string name="metric_unavailable">--</string>
+    <string name="github_error_prefix">No se pudo consultar la API de GitHub: %1$s</string>
+    <string name="orcid_label">ORCID: %1$s</string>
+    <string name="chart_title">Señal de muestra local</string>
+    <string name="chart_badge">Simulada</string>
+    <string name="chart_caption">Gráfico de demostración generado localmente en el dispositivo; no proviene de hardware ni de sensores externos.</string>
+    <string name="keypad_title">Teclado aleatorio</string>
+    <string name="keypad_shuffle">Reordenar</string>
+    <string name="keypad_caption">Ejemplo interactivo que reorganiza los dígitos del 0 al 9 y registra la selección en el historial local.</string>
+    <string name="log_title">Registro de actividad local</string>
+    <string name="log_clear">Limpiar</string>
+    <string name="log_empty">Sin eventos recientes.</string>
+    <string name="footer_status">Aplicación local lista</string>
+    <string name="cd_refresh">Actualizar datos de GitHub</string>
+    <string name="cd_open_repo">Abrir repositorio en el navegador</string>
+    <string name="cd_open_orcid">Abrir perfil ORCID en el navegador</string>
+    <string name="cd_shuffle">Reordenar teclado</string>
+    <string name="cd_clear_logs">Limpiar registro</string>
+    <string name="nav_dashboard">Panel</string>
+    <string name="nav_training">Red neuronal</string>
+    <string name="nn_title">Entrenamiento neuronal</string>
+    <string name="nn_subtitle">Una neurona artificial ejecutada localmente con datos sintéticos</string>
+    <string name="nn_activation_sigmoid">Sigmoide</string>
+    <string name="nn_activation_linear">Lineal</string>
+    <string name="nn_plot_fit">Datos reales vs. predicción (ŷ)</string>
+    <string name="nn_plot_loss">Evolución del error (MSE L)</string>
+    <string name="nn_metric_epoch">Época</string>
+    <string name="nn_metric_loss">Error (MSE)</string>
+    <string name="nn_metric_weight">Peso (w)</string>
+    <string name="nn_metric_bias">Sesgo (b)</string>
+    <string name="nn_metric_grad_w">Gradiente ∂L/∂w</string>
+    <string name="nn_metric_grad_b">Gradiente ∂L/∂b</string>
+    <string name="nn_learning_rate_label">Tasa de aprendizaje (α)</string>
+    <string name="nn_train">Entrenar</string>
+    <string name="nn_pause">Pausar</string>
+    <string name="nn_step">+1 época</string>
+    <string name="nn_reset">Reiniciar</string>
+    <string name="nn_overflow_warning">Inestabilidad numérica detectada: los parámetros crecieron demasiado. Baja la tasa de aprendizaje (α) y pulsa Reiniciar.</string>
+    <string name="nn_eq_heading">Fórmulas activas</string>
+    <string name="nn_eq_forward_sigmoid">1. Forward: z = w·x + b,  a = σ(z) = 1 / (1 + e⁻ᶻ)</string>
+    <string name="nn_eq_forward_linear">1. Forward: z = w·x + b,  a = z</string>
+    <string name="nn_eq_loss">2. Costo MSE: L = (1/m) · Σ (yⱼ − ŷⱼ)²</string>
+    <string name="nn_eq_update">3. Update: w ← w − α·∂L/∂w,  b ← b − α·∂L/∂b</string>
+    <string name="nn_eq_note">Entrenamiento finito en dispositivo: observa cómo L baja hacia un mínimo o diverge si α es demasiado grande.</string>
+    <string name="cd_learning_rate_slider">Ajustar tasa de aprendizaje alfa</string>
+</resources>
